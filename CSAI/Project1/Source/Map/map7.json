@@ -1,0 +1,102 @@
+{
+    "size": 6,
+    "exit_position": [
+        5,
+        2
+    ],
+    "vehicles": [
+        {
+            "id": "A",
+            "x": 0,
+            "y": 2,
+            "length": 2,
+            "orientation": "H",
+            "is_goal": true
+        },
+        {
+            "id": "B",
+            "x": 0,
+            "y": 0,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "C",
+            "x": 1,
+            "y": 0,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "D",
+            "x": 2,
+            "y": 0,
+            "length": 3,
+            "orientation": "H"
+        },
+        {
+            "id": "E",
+            "x": 2,
+            "y": 1,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "F",
+            "x": 4,
+            "y": 1,
+            "length": 3,
+            "orientation": "V"
+        },
+        {
+            "id": "G",
+            "x": 5,
+            "y": 0,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "H",
+            "x": 5,
+            "y": 2,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "I",
+            "x": 4,
+            "y": 4,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "J",
+            "x": 2,
+            "y": 3,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "K",
+            "x": 0,
+            "y": 3,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "L",
+            "x": 0,
+            "y": 5,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "M",
+            "x": 2,
+            "y": 4,
+            "length": 2,
+            "orientation": "V"
+        }
+    ],
+    "difficulty": "Expert"
+}

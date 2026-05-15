@@ -1,0 +1,46 @@
+Seed: 1923
+Map size: 10x10
+Wumpus count: 3
+Pit probability: 0.2
+============================================================
+** FOR EASY TO CODE, WE CHOOSE THE DIRECTION LIKE ARRAY. BUT IN GUI I REVERSE TO SASTISFY THE REQUIREMENTS**
+Before
+
+Row 0:    >    .    .    .    .    P    .    .    G    . 
+Row 1:    .    .    .    .    P    P    P    P    .    . 
+Row 2:    .    .    .    .    .    .    .    P    .    . 
+Row 3:    .    .    P    .    .    .    .    P    .    . 
+Row 4:    P    P    P    .    .    .    .    .    .    . 
+Row 5:    .    P    .    .    W    .    .    .    P    P 
+Row 6:    .    .    .    W    P    .    .    .    .    . 
+Row 7:    .    .    .    .    .    P    .    .    .    . 
+Row 8:    P    .    .    P    P    .    .    .    .    . 
+Row 9:    .    .    W    .    .    .    P    .    .    P 
+        0    1    2    3    4    5    6    7    8    9 
+------------------------------------------------------------
+Map size: 10x10
+Agent position: (0, 0) (bottom-left origin)
+Wumpus positions: [(6, 3), (9, 2), (5, 4)]
+Agent N: -1
+Score: 0
+============================================================
+After
+
+Row 0:    X    X    X    X    X   >P    .    .    G    . 
+Row 1:    X    X    X    X    P    P    P    P    .    . 
+Row 2:    X    X    X    .    .    .    .    P    .    . 
+Row 3:    X    X    P    .    .    .    .    P    .    . 
+Row 4:    P    P    P    .    W    .    .    .    .    . 
+Row 5:    .    P    .    .    .    .    .    .    P    P 
+Row 6:    .    .    W    .    P    .    .    .    .    . 
+Row 7:    .    .    .    .    .    P    .    .    .    . 
+Row 8:    P    .    .    P    P    .    .    .    .    . 
+Row 9:    .    .    .    .    .    W    P    .    .    P 
+        0    1    2    3    4    5    6    7    8    9 
+------------------------------------------------------------
+Map size: 10x10
+Agent position: (0, 5) (bottom-left origin)
+Wumpus positions: [(6, 2), (9, 5), (4, 4)]
+Agent N: -1
+Score: -1035
+============================================================

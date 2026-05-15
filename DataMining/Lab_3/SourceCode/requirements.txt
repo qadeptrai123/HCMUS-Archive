@@ -1,0 +1,5 @@
+scikit-learn
+numba
+numpy
+pandas
+scipy

@@ -1,0 +1,56 @@
+#FE ignore file
+## Logs
+.claude
+*.log
+
+pet-feeder-frontend/logs
+pet-feeder-frontend/*.log
+
+pet-feeder-frontend/npm-debug.log*
+pet-feeder-frontend/yarn-debug.log*
+pet-feeder-frontend/yarn-error.log*
+pet-feeder-frontend/pnpm-debug.log*
+pet-feeder-frontend/lerna-debug.log*
+
+pet-feeder-frontend/node_modules
+pet-feeder-frontend/dist
+pet-feeder-frontend/dist-ssr
+pet-feeder-frontend/*.local
+
+# Editor directories and files
+pet-feeder-frontend/.vscode/*
+pet-feeder-frontend/!.vscode/extensions.json
+pet-feeder-frontend/.idea
+pet-feeder-frontend/.DS_Store
+pet-feeder-frontend/*.suo
+pet-feeder-frontend/*.ntvs*
+pet-feeder-frontend/*.njsproj
+pet-feeder-frontend/*.sln
+pet-feeder-frontend/*.sw?
+
+# Environment files
+pet-feeder-frontend/.env.local
+pet-feeder-frontend/.env.development.local
+pet-feeder-frontend/.env.test.local
+pet-feeder-frontend/.env.production.local
+
+# Testing
+pet-feeder-frontend/coverage
+pet-feeder-frontend/.nyc_output
+
+# Build
+pet-feeder-frontend/build
+pet-feeder-frontend/dist
+
+## BE ignore file
+# Logs
+
+pet-feeder-backend/logs
+pet-feeder-backend/*.log
+pet-feeder-backend/node_modules
+pet-feeder-backend/.config.nodes.json
+pet-feeder-backend/.config.nodes.json.backup
+pet-feeder-backend/.config.runtime.json.backup
+pet-feeder-backend/.config.users.json
+pet-feeder-backend/.config.users.json.backup
+pet-feeder-backend/.sessions.json

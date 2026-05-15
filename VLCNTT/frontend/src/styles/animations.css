@@ -1,0 +1,309 @@
+/* Global Animations and Transitions */
+
+/* Modal and Overlay Animations */
+.modal-overlay {
+  @apply fixed inset-0 z-40 transition-all duration-300 ease-in-out;
+}
+
+.modal-overlay-enter {
+  @apply opacity-0;
+}
+
+.modal-overlay-enter-active {
+  @apply opacity-100;
+}
+
+.modal-overlay-exit {
+  @apply opacity-0;
+}
+
+.modal-blur {
+  @apply fixed inset-0 z-50 bg-black bg-opacity-30 backdrop-blur-sm transition-all duration-300 ease-in-out;
+}
+
+.modal-blur-enter {
+  @apply opacity-0 backdrop-blur-none;
+}
+
+.modal-blur-enter-active {
+  @apply opacity-100 backdrop-blur-sm;
+}
+
+.modal-blur-exit {
+  @apply opacity-0 backdrop-blur-none;
+}
+
+.modal-content {
+  @apply fixed inset-0 z-50 flex items-center justify-center p-4 transition-all duration-300 ease-in-out;
+}
+
+.modal-content-enter {
+  @apply opacity-0 scale-95;
+}
+
+.modal-content-enter-active {
+  @apply opacity-100 scale-100;
+}
+
+.modal-content-exit {
+  @apply opacity-0 scale-95;
+}
+
+.modal-panel {
+  @apply bg-white rounded-xl shadow-xl transform transition-all duration-300 ease-in-out;
+}
+
+.modal-panel-enter {
+  @apply opacity-0 scale-95 translate-y-4;
+}
+
+.modal-panel-enter-active {
+  @apply opacity-100 scale-100 translate-y-0;
+}
+
+.modal-panel-exit {
+  @apply opacity-0 scale-95 translate-y-4;
+}
+
+/* Notification Animations */
+.notification {
+  @apply fixed top-4 right-4 z-50 max-w-sm w-full transform transition-all duration-300 ease-in-out;
+}
+
+.notification-enter {
+  @apply opacity-0 translate-x-full scale-95;
+}
+
+.notification-enter-active {
+  @apply opacity-100 translate-x-0 scale-100;
+}
+
+.notification-exit {
+  @apply opacity-0 translate-x-full scale-95;
+}
+
+.notification-panel {
+  @apply flex items-center p-4 rounded-lg border shadow-lg transform transition-all duration-200 ease-in-out;
+}
+
+.notification-panel:hover {
+  @apply scale-105 shadow-xl;
+}
+
+/* Button Animations */
+.btn-animate {
+  @apply transition-all duration-200 ease-in-out transform;
+}
+
+.btn-animate:hover {
+  @apply scale-105 shadow-md;
+}
+
+.btn-animate:active {
+  @apply scale-95;
+}
+
+.btn-animate:disabled {
+  @apply scale-100 opacity-50 cursor-not-allowed;
+}
+
+/* Loading Animations */
+.loading-pulse {
+  @apply animate-pulse;
+}
+
+.loading-spin {
+  @apply animate-spin;
+}
+
+.loading-bounce {
+  @apply animate-bounce;
+}
+
+/* Fade Animations */
+.fade-in {
+  @apply opacity-0 animate-fade-in;
+}
+
+.fade-out {
+  @apply opacity-100 animate-fade-out;
+}
+
+.slide-up {
+  @apply transform translate-y-full animate-slide-up;
+}
+
+.slide-down {
+  @apply transform -translate-y-full animate-slide-down;
+}
+
+.slide-left {
+  @apply transform translate-x-full animate-slide-left;
+}
+
+.slide-right {
+  @apply transform -translate-x-full animate-slide-right;
+}
+
+/* Custom Keyframes */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-left {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-right {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scale-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+/* Tailwind Animation Extensions */
+.animate-fade-in {
+  animation: fade-in 0.3s ease-in-out forwards;
+}
+
+.animate-fade-out {
+  animation: fade-out 0.3s ease-in-out forwards;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out forwards;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.3s ease-out forwards;
+}
+
+.animate-slide-left {
+  animation: slide-left 0.3s ease-out forwards;
+}
+
+.animate-slide-right {
+  animation: slide-right 0.3s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s ease-out forwards;
+}
+
+.animate-scale-out {
+  animation: scale-out 0.3s ease-out forwards;
+}
+
+/* Ripple Effect */
+.ripple {
+  @apply relative overflow-hidden;
+}
+
+.ripple::before {
+  content: '';
+  @apply absolute inset-0 bg-white bg-opacity-30 scale-0 rounded-full;
+  transition: transform 0.6s ease-out;
+}
+
+.ripple:active::before {
+  @apply scale-150;
+}
+
+/* Smooth Transitions */
+.smooth-transition {
+  @apply transition-all duration-300 ease-in-out;
+}
+
+.smooth-hover {
+  @apply hover:shadow-lg hover:scale-105 transition-all duration-200 ease-in-out;
+}
+
+/* Focus Styles */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-opacity-50 transition-all duration-200;
+}
+
+/* Loading States */
+.loading-skeleton {
+  @apply bg-gray-200 rounded animate-pulse;
+}
+
+.loading-shimmer {
+  @apply relative overflow-hidden bg-gray-200 rounded;
+}
+
+.loading-shimmer::after {
+  content: '';
+  @apply absolute inset-0 bg-gradient-to-r from-transparent via-white to-transparent opacity-60;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}

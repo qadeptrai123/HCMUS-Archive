@@ -1,0 +1,38 @@
+Seed: 1046
+Map size: 6x6
+Wumpus count: 1
+Pit probability: 0.1
+============================================================
+** FOR EASY TO CODE, WE CHOOSE THE DIRECTION LIKE ARRAY. BUT IN GUI I REVERSE TO SASTISFY THE REQUIREMENTS**
+Before
+
+Row 0:    >    .    .    G    .    . 
+Row 1:    .    P    .    .    .    . 
+Row 2:    .    .    .    .    .    . 
+Row 3:    .    .    .    .    .    . 
+Row 4:    .    .    .    .    .    . 
+Row 5:    W    .    .    .    .    . 
+        0    1    2    3    4    5 
+------------------------------------------------------------
+Map size: 6x6
+Agent position: (0, 0) (bottom-left origin)
+Wumpus positions: [(5, 0)]
+Agent N: -1
+Score: 0
+============================================================
+After
+
+Row 0:    <    X    X    X    .    . 
+Row 1:    X    P    .    .    .    . 
+Row 2:    .    .    .    .    .    . 
+Row 3:    .    .    .    .    .    . 
+Row 4:    W    .    .    .    .    . 
+Row 5:    .    .    .    .    .    . 
+        0    1    2    3    4    5 
+------------------------------------------------------------
+Map size: 6x6
+Agent position: (0, 0) (bottom-left origin)
+Wumpus positions: [(4, 0)]
+Agent N: -1
+Score: 986
+============================================================

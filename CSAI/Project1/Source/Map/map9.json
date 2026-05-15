@@ -1,0 +1,95 @@
+{
+    "size": 6,
+    "exit_position": [
+        5,
+        2
+    ],
+    "vehicles": [
+        {
+            "id": "A",
+            "x": 0,
+            "y": 2,
+            "length": 2,
+            "orientation": "H",
+            "is_goal": true
+        },
+        {
+            "id": "B",
+            "x": 0,
+            "y": 0,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "C",
+            "x": 1,
+            "y": 0,
+            "length": 3,
+            "orientation": "H"
+        },
+        {
+            "id": "D",
+            "x": 1,
+            "y": 1,
+            "length": 3,
+            "orientation": "H"
+        },
+        {
+            "id": "E",
+            "x": 4,
+            "y": 0,
+            "length": 3,
+            "orientation": "V"
+        },
+        {
+            "id": "F",
+            "x": 5,
+            "y": 0,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "G",
+            "x": 5,
+            "y": 2,
+            "length": 2,
+            "orientation": "V"
+        },
+        {
+            "id": "H",
+            "x": 1,
+            "y": 3,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "I",
+            "x": 3,
+            "y": 3,
+            "length": 3,
+            "orientation": "V"
+        },
+        {
+            "id": "J",
+            "x": 4,
+            "y": 4,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "K",
+            "x": 0,
+            "y": 5,
+            "length": 2,
+            "orientation": "H"
+        },
+        {
+            "id": "L",
+            "x": 2,
+            "y": 4,
+            "length": 2,
+            "orientation": "V"
+        }
+    ],
+    "difficulty": "Expert"
+}

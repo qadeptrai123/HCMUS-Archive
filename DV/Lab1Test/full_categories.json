@@ -1,0 +1,2960 @@
+[
+  {
+    "id": 8322,
+    "name": "Nhà Sách Tiki",
+    "parent_id": null,
+    "level": 1
+  },
+  {
+    "id": 320,
+    "name": "English Books",
+    "parent_id": 8322,
+    "level": 2
+  },
+  {
+    "id": 623,
+    "name": "Art & Photography",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 5770,
+    "name": "Graphic Design",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 626,
+    "name": "Religion, Culture",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 9423,
+    "name": "Photography",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 97,
+    "name": "Other Arts",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 18358,
+    "name": "Drawing & Painting",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 18360,
+    "name": "Fashion",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 18362,
+    "name": "History - Criticism",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 18364,
+    "name": "Sculpture",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 126,
+    "name": "Music",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 101,
+    "name": "Performing Arts",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 18366,
+    "name": "Collections, Catalogs & Exhibitions",
+    "parent_id": 623,
+    "level": 4
+  },
+  {
+    "id": 27,
+    "name": "Biographies & Memoirs",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 201,
+    "name": "Business Leaders",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 203,
+    "name": "Celebrities & Famous People",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 205,
+    "name": "Family & Childhood",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 202,
+    "name": "Historical, Political & Military",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 204,
+    "name": "Autobiography & Memoirs",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 181,
+    "name": "Travelers & Explorers",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 15658,
+    "name": "Arts & Literature",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 15660,
+    "name": "True Crime",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 18368,
+    "name": "Sports & Outdoor",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 68042,
+    "name": "Survival",
+    "parent_id": 27,
+    "level": 4
+  },
+  {
+    "id": 4,
+    "name": "Business & Economics",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 47,
+    "name": "Finance",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 68048,
+    "name": "Corporate Finance",
+    "parent_id": 47,
+    "level": 5
+  },
+  {
+    "id": 15410,
+    "name": "Economics",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 20,
+    "name": "Investment",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 68062,
+    "name": "Personal Investment",
+    "parent_id": 20,
+    "level": 5
+  },
+  {
+    "id": 68064,
+    "name": "Stock",
+    "parent_id": 20,
+    "level": 5
+  },
+  {
+    "id": 50,
+    "name": "Job - Career",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 13,
+    "name": "Management - Leadership",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 43,
+    "name": "Marketing - Sales",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 59,
+    "name": "Personal Finance",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 9882,
+    "name": "Processes & Infrastructure",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 56,
+    "name": "Skills",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 44,
+    "name": "Communication - Negotiation",
+    "parent_id": 56,
+    "level": 5
+  },
+  {
+    "id": 76,
+    "name": "Presentation",
+    "parent_id": 56,
+    "level": 5
+  },
+  {
+    "id": 70,
+    "name": "Time Management",
+    "parent_id": 56,
+    "level": 5
+  },
+  {
+    "id": 69,
+    "name": "Project Management",
+    "parent_id": 56,
+    "level": 5
+  },
+  {
+    "id": 78,
+    "name": "Other skills",
+    "parent_id": 56,
+    "level": 5
+  },
+  {
+    "id": 68044,
+    "name": "Business and Entrepreneurship",
+    "parent_id": 4,
+    "level": 4
+  },
+  {
+    "id": 68046,
+    "name": "Business Development",
+    "parent_id": 68044,
+    "level": 5
+  },
+  {
+    "id": 614,
+    "name": "How-to - Self Help",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 9900,
+    "name": "Communication & Social Skills",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 334,
+    "name": "Creativity",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 10999,
+    "name": "Emotions",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 9902,
+    "name": "Motivational",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 247,
+    "name": "Personal Improvement",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 10998,
+    "name": "Relationship",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 248,
+    "name": "Religion - Spirituality",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 9899,
+    "name": "Stress Management",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 249,
+    "name": "Success",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 68097,
+    "name": "Anxieties & Phobias",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 68098,
+    "name": "Art Therapy & Relaxation",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 68099,
+    "name": "Happiness",
+    "parent_id": 614,
+    "level": 4
+  },
+  {
+    "id": 7,
+    "name": "Children's Books",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 80,
+    "name": "Baby - Toddler",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 22726,
+    "name": "Board books",
+    "parent_id": 80,
+    "level": 5
+  },
+  {
+    "id": 24728,
+    "name": "Bedtime books",
+    "parent_id": 80,
+    "level": 5
+  },
+  {
+    "id": 15414,
+    "name": "My first books",
+    "parent_id": 80,
+    "level": 5
+  },
+  {
+    "id": 14932,
+    "name": "Slide and see",
+    "parent_id": 80,
+    "level": 5
+  },
+  {
+    "id": 14934,
+    "name": "Sound books",
+    "parent_id": 80,
+    "level": 5
+  },
+  {
+    "id": 14928,
+    "name": "Touchy-Feely",
+    "parent_id": 80,
+    "level": 5
+  },
+  {
+    "id": 9885,
+    "name": "Colouring, Sticker & Activity",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 14832,
+    "name": "Wipe-Clean",
+    "parent_id": 9885,
+    "level": 5
+  },
+  {
+    "id": 14838,
+    "name": "Activity ",
+    "parent_id": 9885,
+    "level": 5
+  },
+  {
+    "id": 14840,
+    "name": "Coloring & Stickers",
+    "parent_id": 9885,
+    "level": 5
+  },
+  {
+    "id": 15458,
+    "name": "Art and craft",
+    "parent_id": 9885,
+    "level": 5
+  },
+  {
+    "id": 15460,
+    "name": "Puzzles, games books",
+    "parent_id": 9885,
+    "level": 5
+  },
+  {
+    "id": 11020,
+    "name": "Early Learning",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 14822,
+    "name": "Phonic & Letter",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 14824,
+    "name": "Number, Shape & Colour",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 14826,
+    "name": "Word books",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 14828,
+    "name": "Music books",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 14830,
+    "name": "Sports - Outdoors",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 15456,
+    "name": "Cooking and gardening",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 15708,
+    "name": "Skills for Starting School",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 15710,
+    "name": "Animals",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 16224,
+    "name": "Self-Help for Kids",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 16228,
+    "name": "Everyday Feelings",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 16232,
+    "name": "Our Emotions and Behavior ",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 16926,
+    "name": "Pre-school",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 68066,
+    "name": "Art & Photography",
+    "parent_id": 11020,
+    "level": 5
+  },
+  {
+    "id": 11019,
+    "name": "Education & Reference",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 14818,
+    "name": "Reading Programme",
+    "parent_id": 11019,
+    "level": 5
+  },
+  {
+    "id": 14820,
+    "name": "Children's Mathematics",
+    "parent_id": 11019,
+    "level": 5
+  },
+  {
+    "id": 15416,
+    "name": "Home Learning",
+    "parent_id": 11019,
+    "level": 5
+  },
+  {
+    "id": 9898,
+    "name": "Foreign Language Books",
+    "parent_id": 11019,
+    "level": 5
+  },
+  {
+    "id": 16150,
+    "name": "Character Education, Leadership for Kids",
+    "parent_id": 11019,
+    "level": 5
+  },
+  {
+    "id": 11018,
+    "name": "Picture & Storybooks",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 280,
+    "name": "Classic Stories & Fairy Tales",
+    "parent_id": 11018,
+    "level": 5
+  },
+  {
+    "id": 14808,
+    "name": "Nursery rhymes and rhyme books",
+    "parent_id": 11018,
+    "level": 5
+  },
+  {
+    "id": 14812,
+    "name": "Pop-up books",
+    "parent_id": 11018,
+    "level": 5
+  },
+  {
+    "id": 17752,
+    "name": "Storybook",
+    "parent_id": 11018,
+    "level": 5
+  },
+  {
+    "id": 9295,
+    "name": "Picture books",
+    "parent_id": 11018,
+    "level": 5
+  },
+  {
+    "id": 9896,
+    "name": "Science, Nature & How It Works",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 14842,
+    "name": "Science & Experiments",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 14844,
+    "name": "Nature & Environment",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 13858,
+    "name": "Encyclopedias & General Knowledge",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 14846,
+    "name": "Astronomy and Space",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 14848,
+    "name": "Computers and Coding",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 14856,
+    "name": "Human body",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 15676,
+    "name": "Cars, Trains & Things That Go",
+    "parent_id": 9896,
+    "level": 5
+  },
+  {
+    "id": 9897,
+    "name": "Growing Up & Facts of Life",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 11014,
+    "name": "History, Geography & Cultures",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 11015,
+    "name": "Literature & Fiction",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 11017,
+    "name": "Action & Adventure",
+    "parent_id": 11015,
+    "level": 5
+  },
+  {
+    "id": 15480,
+    "name": "Family, friends and school",
+    "parent_id": 11015,
+    "level": 5
+  },
+  {
+    "id": 6,
+    "name": "Children's Science Fiction & Fantasy",
+    "parent_id": 11015,
+    "level": 5
+  },
+  {
+    "id": 14810,
+    "name": "Series Books",
+    "parent_id": 7,
+    "level": 4
+  },
+  {
+    "id": 282,
+    "name": "Dictionary",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 14864,
+    "name": "English Language Dictionary",
+    "parent_id": 282,
+    "level": 4
+  },
+  {
+    "id": 14866,
+    "name": "Bilingual Dictionary",
+    "parent_id": 282,
+    "level": 4
+  },
+  {
+    "id": 14652,
+    "name": "Children's & School Dictionary",
+    "parent_id": 282,
+    "level": 4
+  },
+  {
+    "id": 5308,
+    "name": "Education - Teaching",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 14870,
+    "name": "Teaching - Learning",
+    "parent_id": 5308,
+    "level": 4
+  },
+  {
+    "id": 9871,
+    "name": "Kindergarten",
+    "parent_id": 14870,
+    "level": 5
+  },
+  {
+    "id": 8775,
+    "name": "Elementary School: Grades 1 - 5",
+    "parent_id": 14870,
+    "level": 5
+  },
+  {
+    "id": 8776,
+    "name": "Middle School: Grades 6 - 9",
+    "parent_id": 14870,
+    "level": 5
+  },
+  {
+    "id": 8777,
+    "name": "High School: Grades 10 - 12",
+    "parent_id": 14870,
+    "level": 5
+  },
+  {
+    "id": 8778,
+    "name": "University - College",
+    "parent_id": 14870,
+    "level": 5
+  },
+  {
+    "id": 8782,
+    "name": "Foreign Language Study & Reference",
+    "parent_id": 14870,
+    "level": 5
+  },
+  {
+    "id": 14872,
+    "name": "ELTs",
+    "parent_id": 5308,
+    "level": 4
+  },
+  {
+    "id": 14896,
+    "name": "Grammar, vocabulary & skills",
+    "parent_id": 5308,
+    "level": 4
+  },
+  {
+    "id": 14898,
+    "name": "Graded Readers",
+    "parent_id": 5308,
+    "level": 4
+  },
+  {
+    "id": 14900,
+    "name": "Test Preparation",
+    "parent_id": 5308,
+    "level": 4
+  },
+  {
+    "id": 8780,
+    "name": "IELTS Books",
+    "parent_id": 14900,
+    "level": 5
+  },
+  {
+    "id": 9,
+    "name": "Fiction - Literature",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 142,
+    "name": "Children's Action & Adventure",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 139,
+    "name": "Classic",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 140,
+    "name": "Contemporary",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 10997,
+    "name": "Dramas & Plays",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 141,
+    "name": "Historical Fiction",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 73,
+    "name": "Humor & Satire",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 10996,
+    "name": "Literary",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 8,
+    "name": "Mystery, Thriller & Suspense",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 9864,
+    "name": "Mythology & Folk Tales",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 9422,
+    "name": "Romance",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 10995,
+    "name": "Short Stories & Anthologies",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 145,
+    "name": "Poetry",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 110,
+    "name": "History - Criticism",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 14920,
+    "name": "Comics & Graphic Novels",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 14922,
+    "name": "Women's Fiction",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 11016,
+    "name": "Science Fiction & Fantasy",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 68095,
+    "name": "Ancient & Medieval Literature",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 68096,
+    "name": "World Literature",
+    "parent_id": 9,
+    "level": 4
+  },
+  {
+    "id": 6445,
+    "name": "Magazines",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 218,
+    "name": "Medical Books",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 68100,
+    "name": "Basic Medical Sciences",
+    "parent_id": 218,
+    "level": 4
+  },
+  {
+    "id": 68102,
+    "name": "Medical Research",
+    "parent_id": 218,
+    "level": 4
+  },
+  {
+    "id": 68103,
+    "name": "Medicine",
+    "parent_id": 218,
+    "level": 4
+  },
+  {
+    "id": 68104,
+    "name": "Nursing",
+    "parent_id": 218,
+    "level": 4
+  },
+  {
+    "id": 28,
+    "name": "Parenting & Relationships",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 178,
+    "name": "Marriage & Adult Relationships",
+    "parent_id": 28,
+    "level": 4
+  },
+  {
+    "id": 9911,
+    "name": "Babysitting, Day Care & Child Care",
+    "parent_id": 28,
+    "level": 4
+  },
+  {
+    "id": 209,
+    "name": "Parenting",
+    "parent_id": 28,
+    "level": 4
+  },
+  {
+    "id": 211,
+    "name": "Family Health & Relationship",
+    "parent_id": 28,
+    "level": 4
+  },
+  {
+    "id": 9910,
+    "name": "Family Relationships",
+    "parent_id": 211,
+    "level": 5
+  },
+  {
+    "id": 5309,
+    "name": "Reference",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 193,
+    "name": "Crafts & Hobbies",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 11027,
+    "name": "Health, Fitness & Sports",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 11026,
+    "name": "Home Living",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 162,
+    "name": "Psychology",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 29,
+    "name": "Professions",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 15714,
+    "name": "Atlases - Encyclopedia",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 68117,
+    "name": "Encyclopedia",
+    "parent_id": 15714,
+    "level": 5
+  },
+  {
+    "id": 68118,
+    "name": "Maps",
+    "parent_id": 15714,
+    "level": 5
+  },
+  {
+    "id": 15716,
+    "name": "Gardening",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 68113,
+    "name": "Foreign Language Reference",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 68114,
+    "name": "Jobs & Careers",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 68115,
+    "name": "Quotation Reference Books",
+    "parent_id": 5309,
+    "level": 4
+  },
+  {
+    "id": 269,
+    "name": "Science - Technology",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 11031,
+    "name": "Astronomy & Space Science",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 242,
+    "name": "Agriculture & Forestry",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 11032,
+    "name": "Environment",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 11034,
+    "name": "Mathematics",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 11035,
+    "name": "Nature & Ecology",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 11028,
+    "name": "Human & Biology Science",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 10,
+    "name": "Internet - Computers",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 24732,
+    "name": "Others",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 68127,
+    "name": "Chemistry",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 68129,
+    "name": "Physics",
+    "parent_id": 269,
+    "level": 4
+  },
+  {
+    "id": 632,
+    "name": "History, Politics & Social Sciences",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 11021,
+    "name": "Anthropology",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 11022,
+    "name": "Philosophy",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 11023,
+    "name": "Politics & Current Affairs",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 11024,
+    "name": "Social Sciences",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 11025,
+    "name": "Sociology",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 24,
+    "name": "History",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 158,
+    "name": "Religion and Spirituality",
+    "parent_id": 632,
+    "level": 4
+  },
+  {
+    "id": 32,
+    "name": "Travel & Holiday",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 273,
+    "name": "Europe",
+    "parent_id": 32,
+    "level": 4
+  },
+  {
+    "id": 276,
+    "name": "Vietnam",
+    "parent_id": 32,
+    "level": 4
+  },
+  {
+    "id": 275,
+    "name": "Guidebook series",
+    "parent_id": 32,
+    "level": 4
+  },
+  {
+    "id": 14924,
+    "name": "Discovery & Exploration",
+    "parent_id": 32,
+    "level": 4
+  },
+  {
+    "id": 21,
+    "name": "Cookbooks, Food & Wine",
+    "parent_id": 320,
+    "level": 3
+  },
+  {
+    "id": 159,
+    "name": "Drinks & Beverages",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 163,
+    "name": "Ingredients, Methods & Appliances",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 14858,
+    "name": "Regional - International",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 68092,
+    "name": "Asian Cooking",
+    "parent_id": 14858,
+    "level": 5
+  },
+  {
+    "id": 68093,
+    "name": "European Cooking",
+    "parent_id": 14858,
+    "level": 5
+  },
+  {
+    "id": 14860,
+    "name": "Baking - Desserts",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 14862,
+    "name": "Vegetarian & Vegan",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 68078,
+    "name": "Beverages & Wine",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 68088,
+    "name": "Cooking Education & Reference",
+    "parent_id": 21,
+    "level": 4
+  },
+  {
+    "id": 316,
+    "name": "Sách tiếng Việt",
+    "parent_id": 8322,
+    "level": 2
+  },
+  {
+    "id": 839,
+    "name": "Sách văn học",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 4933,
+    "name": "Du ký",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 7358,
+    "name": "Light novel",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 5244,
+    "name": "Phê Bình - Lý Luận Văn Học",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 5245,
+    "name": "Phóng sự - Ký sự - Bút ký",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 67992,
+    "name": "Bút Ký - Tự Truyện",
+    "parent_id": 5245,
+    "level": 5
+  },
+  {
+    "id": 67993,
+    "name": "Phóng Sự - Ký Sự",
+    "parent_id": 5245,
+    "level": 5
+  },
+  {
+    "id": 842,
+    "name": "Tác phẩm kinh điển",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 67994,
+    "name": "Tác Phẩm Kinh Điển Nước Ngoài",
+    "parent_id": 842,
+    "level": 5
+  },
+  {
+    "id": 67995,
+    "name": "Tác Phẩm Kinh Điển Việt Nam",
+    "parent_id": 842,
+    "level": 5
+  },
+  {
+    "id": 446,
+    "name": "Thơ",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 843,
+    "name": "Tiểu sử - Hồi ký",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 844,
+    "name": "Tiểu Thuyết",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 67996,
+    "name": "Tiểu Thuyết Phương Đông",
+    "parent_id": 844,
+    "level": 5
+  },
+  {
+    "id": 67997,
+    "name": "Tiểu Thuyết Phương Tây",
+    "parent_id": 844,
+    "level": 5
+  },
+  {
+    "id": 8973,
+    "name": "Tranh Truyện",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 10079,
+    "name": "Truyện cổ tích - Ngụ ngôn",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 68018,
+    "name": "Truyện Chữ cổ tích - Ngụ ngôn",
+    "parent_id": 10079,
+    "level": 5
+  },
+  {
+    "id": 68019,
+    "name": "Truyện Tranh cổ tích - Ngụ ngôn",
+    "parent_id": 10079,
+    "level": 5
+  },
+  {
+    "id": 444,
+    "name": "Truyện cười",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 6750,
+    "name": "Truyện dài",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 1367,
+    "name": "Truyện đam mỹ",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 67792,
+    "name": "Truyện Tranh Đam Mỹ",
+    "parent_id": 1367,
+    "level": 5
+  },
+  {
+    "id": 67998,
+    "name": "Truyện Chữ Đam Mỹ",
+    "parent_id": 1367,
+    "level": 5
+  },
+  {
+    "id": 840,
+    "name": "Truyện Giả tưởng - Huyền Bí - Phiêu Lưu",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 639,
+    "name": "Truyện kiếm hiệp",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 665,
+    "name": "Truyện kinh dị",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 845,
+    "name": "Truyện ngắn - Tản văn - Tạp Văn",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 67999,
+    "name": "Truyện ngắn - Tản văn - Tạp Văn Nước Ngoài",
+    "parent_id": 845,
+    "level": 5
+  },
+  {
+    "id": 68000,
+    "name": "Truyện ngắn - Tản văn - Tạp Văn Việt Nam",
+    "parent_id": 845,
+    "level": 5
+  },
+  {
+    "id": 1521,
+    "name": "Truyện ngôn tình",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 664,
+    "name": "Truyện trinh thám",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 26904,
+    "name": "Ca Dao - Tục Ngữ - Thành ngữ",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 67989,
+    "name": "Ca Dao",
+    "parent_id": 26904,
+    "level": 5
+  },
+  {
+    "id": 67990,
+    "name": "Thành Ngữ",
+    "parent_id": 26904,
+    "level": 5
+  },
+  {
+    "id": 67991,
+    "name": "Tục Ngữ",
+    "parent_id": 26904,
+    "level": 5
+  },
+  {
+    "id": 26902,
+    "name": "Sách ảnh",
+    "parent_id": 839,
+    "level": 4
+  },
+  {
+    "id": 846,
+    "name": "Sách kinh tế",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 847,
+    "name": "Bài học kinh doanh",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 483,
+    "name": "Sách doanh nhân",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 372,
+    "name": "Sách khởi nghiệp",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 593,
+    "name": "Sách kinh tế học",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 67897,
+    "name": "Bảo hiểm",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 67898,
+    "name": "Chính sách kinh tế & phát triển",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 67899,
+    "name": "Kinh tế vi mô",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 67900,
+    "name": "Kinh tế vĩ mô",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 67901,
+    "name": "Sách kinh tế học - khác",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 67902,
+    "name": "Thuế",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 67903,
+    "name": "Tiền kỹ thuật số",
+    "parent_id": 593,
+    "level": 5
+  },
+  {
+    "id": 385,
+    "name": "Sách kỹ năng làm việc",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 848,
+    "name": "Sách Marketing - Bán hàng ",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 849,
+    "name": "Sách quản trị, lãnh đạo",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 4144,
+    "name": "Sách quản trị nhân lực",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 67904,
+    "name": "Sách tài chính",
+    "parent_id": 846,
+    "level": 4
+  },
+  {
+    "id": 369,
+    "name": "Kế toán",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 5246,
+    "name": "Sách tài chính - khác",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67910,
+    "name": "Đầu tư",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67911,
+    "name": "Huy động vốn",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67912,
+    "name": "Kỹ thuật tài chính",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67913,
+    "name": "Quản lý rủi ro tài chính",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67914,
+    "name": "Quản lý tài sản",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67915,
+    "name": "Tài chính cá nhân",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67916,
+    "name": "Tài chính công",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 67918,
+    "name": "Tài chính doanh nghiệp",
+    "parent_id": 67904,
+    "level": 5
+  },
+  {
+    "id": 393,
+    "name": "Sách thiếu nhi ",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 852,
+    "name": "Đạo đức - Kỹ năng sống",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 853,
+    "name": "Kiến thức - Bách khoa",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 856,
+    "name": "Tô màu - Luyện chữ  ",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 1753,
+    "name": "Truyện cổ tích",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 854,
+    "name": "Truyện kể cho bé",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 6040,
+    "name": "Truyện tranh Ehon",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 855,
+    "name": "Truyện tranh thiếu nhi",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 1754,
+    "name": "Văn học thiếu nhi",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 67953,
+    "name": "Sách chuyển động -Tương tác",
+    "parent_id": 393,
+    "level": 4
+  },
+  {
+    "id": 870,
+    "name": "Sách kỹ năng sống",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 871,
+    "name": "Sách tư duy - Kỹ năng sống",
+    "parent_id": 870,
+    "level": 4
+  },
+  {
+    "id": 716,
+    "name": "Sách hướng nghiệp",
+    "parent_id": 870,
+    "level": 4
+  },
+  {
+    "id": 67929,
+    "name": "Sách kỹ năng mềm",
+    "parent_id": 870,
+    "level": 4
+  },
+  {
+    "id": 872,
+    "name": "Nghệ thuật sống",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67935,
+    "name": "Kỹ năng Giải quyết vấn đề",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67936,
+    "name": "Kỹ Năng Giao Tiếp",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67937,
+    "name": "Kỹ Năng Khác",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67940,
+    "name": "Kỹ năng Quản lí thời gian",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67941,
+    "name": "Kỹ năng Quản lý cảm xúc",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67942,
+    "name": "Kỹ Năng Sáng Tạo",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67943,
+    "name": "Kỹ năng Teamwork",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67944,
+    "name": "Sách Chữa Lành",
+    "parent_id": 67929,
+    "level": 5
+  },
+  {
+    "id": 67945,
+    "name": "Sách tâm lý học",
+    "parent_id": 870,
+    "level": 4
+  },
+  {
+    "id": 67946,
+    "name": "Sách tâm lý học - khác",
+    "parent_id": 67945,
+    "level": 5
+  },
+  {
+    "id": 67947,
+    "name": "Tâm lý học hành vi",
+    "parent_id": 67945,
+    "level": 5
+  },
+  {
+    "id": 67950,
+    "name": "Tâm lý học tội phạm",
+    "parent_id": 67945,
+    "level": 5
+  },
+  {
+    "id": 2527,
+    "name": "Nuôi dạy con",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 6138,
+    "name": "Sách Thai Giáo",
+    "parent_id": 2527,
+    "level": 4
+  },
+  {
+    "id": 68028,
+    "name": "Dinh dưỡng thai kỳ",
+    "parent_id": 6138,
+    "level": 5
+  },
+  {
+    "id": 68029,
+    "name": "Sức khỏe mẹ bầu",
+    "parent_id": 6138,
+    "level": 5
+  },
+  {
+    "id": 68030,
+    "name": "Thai giáo",
+    "parent_id": 6138,
+    "level": 5
+  },
+  {
+    "id": 3271,
+    "name": "Sách Kiến Thức - Kỹ Năng Cho Trẻ",
+    "parent_id": 2527,
+    "level": 4
+  },
+  {
+    "id": 3320,
+    "name": "Cẩm nang làm cha mẹ",
+    "parent_id": 2527,
+    "level": 4
+  },
+  {
+    "id": 3272,
+    "name": "Sách Dinh Dưỡng - Sức Khỏe Cho Bé",
+    "parent_id": 2527,
+    "level": 4
+  },
+  {
+    "id": 68026,
+    "name": "Chăm sóc sức khỏe em bé",
+    "parent_id": 3272,
+    "level": 5
+  },
+  {
+    "id": 68027,
+    "name": "Sách ăn dặm cho bé",
+    "parent_id": 3272,
+    "level": 5
+  },
+  {
+    "id": 68020,
+    "name": "Giáo dục tuổi teen",
+    "parent_id": 2527,
+    "level": 4
+  },
+  {
+    "id": 68021,
+    "name": "Phương pháp giáo dục trẻ",
+    "parent_id": 2527,
+    "level": 4
+  },
+  {
+    "id": 68022,
+    "name": "Phương pháp giáo dục con của người Do Thái",
+    "parent_id": 68021,
+    "level": 5
+  },
+  {
+    "id": 68023,
+    "name": "Phương pháp giáo dục con của người Nhật",
+    "parent_id": 68021,
+    "level": 5
+  },
+  {
+    "id": 68024,
+    "name": "Phương pháp giáo dục khác",
+    "parent_id": 68021,
+    "level": 5
+  },
+  {
+    "id": 68025,
+    "name": "Phương pháp giáo dục Montessori",
+    "parent_id": 68021,
+    "level": 5
+  },
+  {
+    "id": 2321,
+    "name": "Sách Giáo Khoa - Giáo Trình",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 16660,
+    "name": "Sách Giáo Khoa Cấp 1",
+    "parent_id": 2321,
+    "level": 4
+  },
+  {
+    "id": 16662,
+    "name": "Sách Giáo Khoa Cấp 2",
+    "parent_id": 2321,
+    "level": 4
+  },
+  {
+    "id": 16664,
+    "name": "Sách Giáo Khoa Cấp 3",
+    "parent_id": 2321,
+    "level": 4
+  },
+  {
+    "id": 6991,
+    "name": "Giáo Trình Đại Học - Cao Đẳng",
+    "parent_id": 2321,
+    "level": 4
+  },
+  {
+    "id": 67844,
+    "name": "Giáo trình đại cương",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67845,
+    "name": "Giáo trình đại học - cao đẳng - khác",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67846,
+    "name": "Kinh tế - Tài chính - Quản trị",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67847,
+    "name": "Kỹ sư - Điện tử - Công nghệ thông tin",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67848,
+    "name": "Luật",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67849,
+    "name": "Ngôn ngữ học",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67850,
+    "name": "Sư phạm",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67851,
+    "name": "Tài nguyên - Môi trường",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 67852,
+    "name": "Y - Dược",
+    "parent_id": 6991,
+    "level": 5
+  },
+  {
+    "id": 887,
+    "name": "Sách Học Ngoại Ngữ",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 1856,
+    "name": "Sách Học Tiếng Anh",
+    "parent_id": 887,
+    "level": 4
+  },
+  {
+    "id": 67853,
+    "name": "Luyện thi IELTS",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67854,
+    "name": "Luyện thi TOEFL",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67855,
+    "name": "Luyện thi TOEIC",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67856,
+    "name": "Ngữ pháp Tiếng Anh",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67857,
+    "name": "Sách học tiếng anh - khác",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67858,
+    "name": "Tiếng Anh giao tiếp",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67859,
+    "name": "Từ Vựng Tiếng Anh",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 67860,
+    "name": "Tiếng Anh Thiếu Nhi",
+    "parent_id": 1856,
+    "level": 5
+  },
+  {
+    "id": 1524,
+    "name": "Sách Học Tiếng Nhật",
+    "parent_id": 887,
+    "level": 4
+  },
+  {
+    "id": 67872,
+    "name": "Luyện thi Tiếng Nhật",
+    "parent_id": 1524,
+    "level": 5
+  },
+  {
+    "id": 67877,
+    "name": "Luyện thi N1",
+    "parent_id": 67872,
+    "level": 6
+  },
+  {
+    "id": 67878,
+    "name": "Luyện thi N2",
+    "parent_id": 67872,
+    "level": 6
+  },
+  {
+    "id": 67879,
+    "name": "Luyện thi N3",
+    "parent_id": 67872,
+    "level": 6
+  },
+  {
+    "id": 67880,
+    "name": "Luyện thi N4",
+    "parent_id": 67872,
+    "level": 6
+  },
+  {
+    "id": 67881,
+    "name": "Luyện thi N5",
+    "parent_id": 67872,
+    "level": 6
+  },
+  {
+    "id": 1526,
+    "name": "Sách Học Tiếng Hàn",
+    "parent_id": 887,
+    "level": 4
+  },
+  {
+    "id": 67861,
+    "name": "Giao tiếp Tiếng Hàn",
+    "parent_id": 1526,
+    "level": 5
+  },
+  {
+    "id": 67862,
+    "name": "Luyện thi TOPIK",
+    "parent_id": 1526,
+    "level": 5
+  },
+  {
+    "id": 67863,
+    "name": "Ngữ pháp Tiếng Hàn",
+    "parent_id": 1526,
+    "level": 5
+  },
+  {
+    "id": 67864,
+    "name": "Sách học tiếng hàn - khác",
+    "parent_id": 1526,
+    "level": 5
+  },
+  {
+    "id": 67865,
+    "name": "Từ vựng Tiếng Hàn",
+    "parent_id": 1526,
+    "level": 5
+  },
+  {
+    "id": 1881,
+    "name": "Sách Học Tiếng Hoa",
+    "parent_id": 887,
+    "level": 4
+  },
+  {
+    "id": 67866,
+    "name": "Giáo trình Hán ngữ",
+    "parent_id": 1881,
+    "level": 5
+  },
+  {
+    "id": 67867,
+    "name": "Luyện thi Tiếng Hoa HSK",
+    "parent_id": 1881,
+    "level": 5
+  },
+  {
+    "id": 67868,
+    "name": "Ngữ pháp Tiếng Hoa",
+    "parent_id": 1881,
+    "level": 5
+  },
+  {
+    "id": 67869,
+    "name": "Sách học tiếng hoa - khác",
+    "parent_id": 1881,
+    "level": 5
+  },
+  {
+    "id": 67870,
+    "name": "Tập viết chữ Hán",
+    "parent_id": 1881,
+    "level": 5
+  },
+  {
+    "id": 67871,
+    "name": "Tiếng Hoa Giao Tiếp",
+    "parent_id": 1881,
+    "level": 5
+  },
+  {
+    "id": 1527,
+    "name": "Ngoại Ngữ Khác",
+    "parent_id": 887,
+    "level": 4
+  },
+  {
+    "id": 2320,
+    "name": "Sách Tham Khảo",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 2248,
+    "name": "Sách tham khảo cấp I",
+    "parent_id": 2320,
+    "level": 4
+  },
+  {
+    "id": 2249,
+    "name": "Sách tham khảo cấp II",
+    "parent_id": 2320,
+    "level": 4
+  },
+  {
+    "id": 2250,
+    "name": "Sách tham khảo cấp III",
+    "parent_id": 2320,
+    "level": 4
+  },
+  {
+    "id": 7971,
+    "name": "Sách Luyện Thi Đại Học - Cao Đẳng",
+    "parent_id": 2320,
+    "level": 4
+  },
+  {
+    "id": 9997,
+    "name": "Thẻ luyện thi",
+    "parent_id": 2320,
+    "level": 4
+  },
+  {
+    "id": 18372,
+    "name": "Sách chuyên đề",
+    "parent_id": 2320,
+    "level": 4
+  },
+  {
+    "id": 897,
+    "name": "Từ Điển",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 898,
+    "name": "Từ Điển Tiếng Anh",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 68015,
+    "name": "Từ Điển Anh - Anh",
+    "parent_id": 898,
+    "level": 5
+  },
+  {
+    "id": 68016,
+    "name": "Từ Điển Anh - Việt",
+    "parent_id": 898,
+    "level": 5
+  },
+  {
+    "id": 68017,
+    "name": "Từ Điển Việt - Anh",
+    "parent_id": 898,
+    "level": 5
+  },
+  {
+    "id": 900,
+    "name": "Từ Điển Tiếng Trung",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 899,
+    "name": "Từ Điển Tiếng Hàn",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 901,
+    "name": "Từ Điển Tiếng Nhật",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 902,
+    "name": "Từ Điển Tiếng Pháp",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 903,
+    "name": "Từ Điển Tiếng Việt",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 904,
+    "name": "Từ Điển Ngôn Ngữ Khác",
+    "parent_id": 897,
+    "level": 4
+  },
+  {
+    "id": 873,
+    "name": "Sách Kiến Thức Tổng Hợp",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 9733,
+    "name": "Kiến Thức Bách Khoa",
+    "parent_id": 873,
+    "level": 4
+  },
+  {
+    "id": 886,
+    "name": "Lĩnh vực khác",
+    "parent_id": 873,
+    "level": 4
+  },
+  {
+    "id": 7671,
+    "name": "Sách Chiêm Tinh - Horoscope",
+    "parent_id": 873,
+    "level": 4
+  },
+  {
+    "id": 67887,
+    "name": "Chiêm Tinh Học",
+    "parent_id": 7671,
+    "level": 5
+  },
+  {
+    "id": 67888,
+    "name": "Sách chiêm tinh - horoscope - khác",
+    "parent_id": 7671,
+    "level": 5
+  },
+  {
+    "id": 67889,
+    "name": "Tarot",
+    "parent_id": 7671,
+    "level": 5
+  },
+  {
+    "id": 67890,
+    "name": "Thần Số Học - Nhân Số Học",
+    "parent_id": 7671,
+    "level": 5
+  },
+  {
+    "id": 67892,
+    "name": "Tử Vi",
+    "parent_id": 7671,
+    "level": 5
+  },
+  {
+    "id": 877,
+    "name": "Sách giáo dục",
+    "parent_id": 873,
+    "level": 4
+  },
+  {
+    "id": 867,
+    "name": "Sách Phong Thủy - Kinh Dịch",
+    "parent_id": 873,
+    "level": 4
+  },
+  {
+    "id": 67891,
+    "name": "Kinh Dịch Học",
+    "parent_id": 867,
+    "level": 5
+  },
+  {
+    "id": 67893,
+    "name": "Phong Thủy",
+    "parent_id": 867,
+    "level": 5
+  },
+  {
+    "id": 9120,
+    "name": "Triết Học",
+    "parent_id": 873,
+    "level": 4
+  },
+  {
+    "id": 67894,
+    "name": "Triết học khác",
+    "parent_id": 9120,
+    "level": 5
+  },
+  {
+    "id": 67895,
+    "name": "Triết Học phương Đông",
+    "parent_id": 9120,
+    "level": 5
+  },
+  {
+    "id": 67896,
+    "name": "Triết Học phương Tây",
+    "parent_id": 9120,
+    "level": 5
+  },
+  {
+    "id": 879,
+    "name": "Sách Khoa Học - Kỹ Thuật",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 67882,
+    "name": "Sách khoa học",
+    "parent_id": 879,
+    "level": 4
+  },
+  {
+    "id": 67883,
+    "name": "Sách kỹ thuật",
+    "parent_id": 879,
+    "level": 4
+  },
+  {
+    "id": 67884,
+    "name": "Kỹ Thuật Điện",
+    "parent_id": 67883,
+    "level": 5
+  },
+  {
+    "id": 67885,
+    "name": "Kỹ Thuật khác",
+    "parent_id": 67883,
+    "level": 5
+  },
+  {
+    "id": 67886,
+    "name": "Kỹ Thuật Ô Tô - Xe máy",
+    "parent_id": 67883,
+    "level": 5
+  },
+  {
+    "id": 880,
+    "name": "Sách Lịch sử",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 9724,
+    "name": "Lịch Sử Việt Nam",
+    "parent_id": 880,
+    "level": 4
+  },
+  {
+    "id": 9725,
+    "name": "Lịch Sử Thế Giới",
+    "parent_id": 880,
+    "level": 4
+  },
+  {
+    "id": 881,
+    "name": "Điện Ảnh - Nhạc - Họa",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 9727,
+    "name": "Âm Nhạc - Điện Ảnh",
+    "parent_id": 881,
+    "level": 4
+  },
+  {
+    "id": 67793,
+    "name": "Âm nhạc - điện ảnh - khác",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 67803,
+    "name": "Kỹ thuật Nhiếp Ảnh",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 67804,
+    "name": "Nhạc lý",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 67805,
+    "name": "Sách học Đàn Guitar",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 67806,
+    "name": "Sách học Đàn Organ",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 67807,
+    "name": "Sách học Đàn Piano",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 67809,
+    "name": "Vở chép nhạc",
+    "parent_id": 9727,
+    "level": 5
+  },
+  {
+    "id": 9728,
+    "name": "Mỹ Thuật - Kiến Trúc",
+    "parent_id": 881,
+    "level": 4
+  },
+  {
+    "id": 67810,
+    "name": "Họa sĩ nổi tiếng",
+    "parent_id": 9728,
+    "level": 5
+  },
+  {
+    "id": 67811,
+    "name": "Mỹ thuật - Kiến trúc Thế giới",
+    "parent_id": 9728,
+    "level": 5
+  },
+  {
+    "id": 67812,
+    "name": "Mỹ thuật - Kiến trúc Việt Nam",
+    "parent_id": 9728,
+    "level": 5
+  },
+  {
+    "id": 4142,
+    "name": "Sách Tô Màu Dành Cho Người Lớn",
+    "parent_id": 881,
+    "level": 4
+  },
+  {
+    "id": 1084,
+    "name": "Truyện Tranh, Manga, Comic",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 861,
+    "name": "Sách Tôn Giáo - Tâm Linh",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 67978,
+    "name": "Công Giáo",
+    "parent_id": 861,
+    "level": 4
+  },
+  {
+    "id": 67979,
+    "name": "Phật giáo",
+    "parent_id": 861,
+    "level": 4
+  },
+  {
+    "id": 67980,
+    "name": "Tôn Giáo - Tâm Linh Khác",
+    "parent_id": 861,
+    "level": 4
+  },
+  {
+    "id": 857,
+    "name": "Sách Văn Hóa - Địa Lý - Du Lịch",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 858,
+    "name": "Sách Danh Nhân",
+    "parent_id": 857,
+    "level": 4
+  },
+  {
+    "id": 67981,
+    "name": "Danh nhân Nước Ngoài",
+    "parent_id": 858,
+    "level": 5
+  },
+  {
+    "id": 67982,
+    "name": "Danh nhân Việt Nam",
+    "parent_id": 858,
+    "level": 5
+  },
+  {
+    "id": 859,
+    "name": "Sách Địa Danh - Du Lịch",
+    "parent_id": 857,
+    "level": 4
+  },
+  {
+    "id": 67983,
+    "name": "Châu Á",
+    "parent_id": 859,
+    "level": 5
+  },
+  {
+    "id": 67984,
+    "name": "Châu Âu",
+    "parent_id": 859,
+    "level": 5
+  },
+  {
+    "id": 67985,
+    "name": "Châu Lục khác",
+    "parent_id": 859,
+    "level": 5
+  },
+  {
+    "id": 67986,
+    "name": "Châu Mỹ",
+    "parent_id": 859,
+    "level": 5
+  },
+  {
+    "id": 6992,
+    "name": "Sách Phong Tục - Tập Quán",
+    "parent_id": 857,
+    "level": 4
+  },
+  {
+    "id": 67987,
+    "name": "Sách Phong Tục - Tập Quán Nước ngoài",
+    "parent_id": 6992,
+    "level": 5
+  },
+  {
+    "id": 67988,
+    "name": "Sách Phong Tục - Tập Quán Việt Nam",
+    "parent_id": 6992,
+    "level": 5
+  },
+  {
+    "id": 875,
+    "name": "Sách Chính Trị - Pháp Lý",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 6993,
+    "name": "Lý Luận Chính Trị",
+    "parent_id": 875,
+    "level": 4
+  },
+  {
+    "id": 67833,
+    "name": "Chính trị đảng phái",
+    "parent_id": 6993,
+    "level": 5
+  },
+  {
+    "id": 67835,
+    "name": "Chủ nghĩa xã hội - Tư tưởng Hồ Chí Minh",
+    "parent_id": 6993,
+    "level": 5
+  },
+  {
+    "id": 67836,
+    "name": "Kinh tế chính trị",
+    "parent_id": 6993,
+    "level": 5
+  },
+  {
+    "id": 67838,
+    "name": "Triết học",
+    "parent_id": 6993,
+    "level": 5
+  },
+  {
+    "id": 883,
+    "name": "Luật - Văn Bản Luật",
+    "parent_id": 875,
+    "level": 4
+  },
+  {
+    "id": 67817,
+    "name": "Luật Dân sự",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67822,
+    "name": "Luật Đất đai",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67823,
+    "name": "Luật Hành chính",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67824,
+    "name": "Luật Hình sự",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67825,
+    "name": "Luật Hôn nhân và Gia đình",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67826,
+    "name": "Luật Kinh tế",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67827,
+    "name": "Luật Lao động",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67828,
+    "name": "Luật Nhà nước",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67829,
+    "name": "Luật Quốc tế",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67830,
+    "name": "Luật Tài chính",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67831,
+    "name": "Luật Tố tụng dân sự",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 67832,
+    "name": "Luật Tố tụng hình sự",
+    "parent_id": 883,
+    "level": 5
+  },
+  {
+    "id": 882,
+    "name": "Sách Nông - Lâm - Ngư Nghiệp",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 876,
+    "name": "Sách Công Nghệ Thông Tin",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 9721,
+    "name": "Tin Học Văn Phòng",
+    "parent_id": 876,
+    "level": 4
+  },
+  {
+    "id": 9723,
+    "name": "Lập Trình",
+    "parent_id": 876,
+    "level": 4
+  },
+  {
+    "id": 9722,
+    "name": "Thiết Kế - Đồ Họa",
+    "parent_id": 876,
+    "level": 4
+  },
+  {
+    "id": 67957,
+    "name": "Làm phim",
+    "parent_id": 9722,
+    "level": 5
+  },
+  {
+    "id": 67958,
+    "name": "Thiết kế đồ họa",
+    "parent_id": 9722,
+    "level": 5
+  },
+  {
+    "id": 67961,
+    "name": "Thiết kế kiến trúc",
+    "parent_id": 9722,
+    "level": 5
+  },
+  {
+    "id": 67962,
+    "name": "Thiết kế nội thất",
+    "parent_id": 9722,
+    "level": 5
+  },
+  {
+    "id": 885,
+    "name": "Sách Y Học",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 68001,
+    "name": "Sách Y Học Cổ Truyền",
+    "parent_id": 885,
+    "level": 4
+  },
+  {
+    "id": 68002,
+    "name": "Sách Y Học Hiện Đại",
+    "parent_id": 885,
+    "level": 4
+  },
+  {
+    "id": 68003,
+    "name": "Sách Y Học Khác",
+    "parent_id": 885,
+    "level": 4
+  },
+  {
+    "id": 1468,
+    "name": "Tạp Chí - Catalogue",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 868,
+    "name": "Sách Tâm lý - Giới tính",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 6994,
+    "name": "Sách Hôn Nhân - Giới Tính",
+    "parent_id": 868,
+    "level": 4
+  },
+  {
+    "id": 850,
+    "name": "Sách Tâm Lý Tuổi Teen",
+    "parent_id": 868,
+    "level": 4
+  },
+  {
+    "id": 862,
+    "name": "Sách Thường Thức - Gia Đình",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 863,
+    "name": "Chăm sóc sức khỏe",
+    "parent_id": 862,
+    "level": 4
+  },
+  {
+    "id": 67965,
+    "name": "Ăn kiêng - Giảm cân",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67966,
+    "name": "An toàn & Sơ cứu",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67970,
+    "name": "Sự lão hóa - trẻ hỏa",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67973,
+    "name": "Sức khỏe nam giới",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67974,
+    "name": "Sức khỏe phụ nữ",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67975,
+    "name": "Sức khỏe tinh thần",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67976,
+    "name": "Thể dục - Thể hình",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 67977,
+    "name": "Tiêm chủng",
+    "parent_id": 863,
+    "level": 5
+  },
+  {
+    "id": 6989,
+    "name": "May - Thêu - Thời Trang",
+    "parent_id": 862,
+    "level": 4
+  },
+  {
+    "id": 4902,
+    "name": "Sách Làm Đẹp",
+    "parent_id": 862,
+    "level": 4
+  },
+  {
+    "id": 865,
+    "name": "Sách Nấu ăn",
+    "parent_id": 862,
+    "level": 4
+  },
+  {
+    "id": 6905,
+    "name": "Thể Dục - Thể Thao",
+    "parent_id": 316,
+    "level": 3
+  },
+  {
+    "id": 68004,
+    "name": "Chạy bộ",
+    "parent_id": 6905,
+    "level": 4
+  },
+  {
+    "id": 68005,
+    "name": "Đối Kháng",
+    "parent_id": 6905,
+    "level": 4
+  },
+  {
+    "id": 68006,
+    "name": "Thể dục - thể thao - khác",
+    "parent_id": 6905,
+    "level": 4
+  },
+  {
+    "id": 68008,
+    "name": "Thể thao trí tuệ",
+    "parent_id": 6905,
+    "level": 4
+  },
+  {
+    "id": 68013,
+    "name": "Cờ Tướng",
+    "parent_id": 68008,
+    "level": 5
+  },
+  {
+    "id": 68014,
+    "name": "Cờ Vua",
+    "parent_id": 68008,
+    "level": 5
+  },
+  {
+    "id": 68009,
+    "name": "Yoga",
+    "parent_id": 6905,
+    "level": 4
+  }
+]
